@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Joshua Emmanuel Torre — Android Engineer & ML Builder at Samsung R&D." />
+  <title>Joshua Torre</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='18' fill='%2300D4FF'/><text x='50' y='72' font-family='monospace' font-size='52' font-weight='900' text-anchor='middle' fill='%23000'>JT</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">JT</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- PARTICLE BACKGROUND -->
+  <canvas id="bg-canvas"></canvas>
+
+  <!-- ===================== HERO ===================== -->
+  <section id="hero">
+    <div class="hero-content">
+      <p class="hero-eyebrow">Hello, I'm</p>
+      <h1 class="hero-name">
+        <span>Joshua</span>
+        <span>Torre</span>
+      </h1>
+      <p class="hero-headline">Android Engineer · ML Builder<br>Shipping production at Samsung.</p>
+      <div class="hero-ctas">
+        <a href="#work" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Contact Me</a>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT ===================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <p class="section-eyebrow">About</p>
+      <div class="about-grid">
+        <p class="about-text">
+          Android Engineer with 2+ years building large-scale production apps at Samsung.
+          I lead feature development for Samsung Wallet's Perks and Deals &amp; Cashback modules,
+          shipped a PoC for executive stakeholders under a 2-week deadline, and graduated
+          Cum Laude from De La Salle University with a thesis on ML-powered sign language
+          recognition. I build with AI every day to move faster.
+        </p>
+        <div class="skills-panel">
+          <div class="skill-group">
+            <p class="skill-label">Technical Skills</p>
+            <div class="tags">
+              <span class="tag">Kotlin</span>
+              <span class="tag">Jetpack Compose</span>
+              <span class="tag">Java</span>
+              <span class="tag">Android SDK</span>
+              <span class="tag">Android Studio</span>
+              <span class="tag">MVVM</span>
+              <span class="tag">MVI</span>
+              <span class="tag">Python</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">C/C++</span>
+              <span class="tag">Machine Learning</span>
+              <span class="tag">MATLAB</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <p class="skill-label">AI Tools I Use Daily</p>
+            <div class="tags">
+              <span class="tag tag--accent">Claude / Claude Code</span>
+              <span class="tag tag--accent">ChatGPT / GPT-4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section id="experience" class="section">
+    <div class="container">
+      <p class="section-eyebrow">Experience</p>
+      <div class="timeline">
+
+        <article class="exp-card stagger-child">
+          <div class="exp-header">
+            <div class="exp-meta">
+              <h3 class="exp-role">Android Engineer</h3>
+              <p class="exp-company">Samsung R&D Institute Philippines</p>
+            </div>
+            <span class="exp-date">May 2024 – Present</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Android developer for <strong>Samsung Wallet</strong>, supporting a US-based client on a large-scale production app with multiple high-traffic modules.</li>
+            <li><strong>Module Lead — Perks:</strong> Owned feature development, enhancements, and maintenance for one of the app's main tabs.</li>
+            <li><strong>Module Lead — Deals &amp; Cashback:</strong> Enabled users to discover promotions, offers, and rewards within the Samsung Wallet ecosystem.</li>
+            <li>Implemented features with Jetpack Compose, Kotlin, and modern Android architecture components.</li>
+            <li>Delivered a PoC in a compressed <strong>2-week timeline</strong> for executive review; commended by leadership and stakeholders.</li>
+            <li>Collaborated with product, design, QA, and backend teams to ship US market requirements.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card stagger-child">
+          <div class="exp-header">
+            <div class="exp-meta">
+              <h3 class="exp-role">Data Engineer Intern</h3>
+              <p class="exp-company">Delivery Hero (foodpanda)</p>
+            </div>
+            <span class="exp-date">Apr 2023 – Aug 2023</span>
+          </div>
+          <ul class="exp-bullets">
+            <li>Oversaw data pipeline health and resolved incidents to ensure seamless access for data consumers.</li>
+            <li>Migrated legacy views to updated, higher-quality models.</li>
+            <li>Created internal documentation to support knowledge sharing and onboarding.</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== EDUCATION ===================== -->
+  <section id="education" class="section">
+    <div class="container">
+      <p class="section-eyebrow">Education</p>
+      <article class="exp-card">
+        <div class="exp-header">
+          <div class="exp-meta">
+            <h3 class="exp-role">BS Computer Engineering</h3>
+            <p class="exp-company">De La Salle University – Manila</p>
+          </div>
+          <span class="exp-date">Sep 2019 – Dec 2023</span>
+        </div>
+        <ul class="exp-bullets">
+          <li><strong>Cum Laude</strong></li>
+          <li>St. La Salle Scholar — granted to academically competent, financially challenged high school students</li>
+          <li>DOST-SEI RA 7687 Scholar — awarded to top-performing students pursuing science &amp; technology careers</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===================== BEST WORK ===================== -->
+  <section id="work" class="section">
+    <div class="container">
+      <p class="section-eyebrow">Best Work</p>
+      <div class="work-card">
+
+        <div class="work-demo">
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="scan-line"></div>
+              <div class="scan-box"></div>
+              <div class="demo-placeholder">
+                <div class="demo-icon">
+                  <!-- hand / gesture icon -->
+                  <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M18 11V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2"/>
+                    <path d="M14 10.5V4a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1"/>
+                    <path d="M10 10.5V6a2 2 0 0 0-2-2 2 2 0 0 0-2 2v8"/>
+                    <path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15"/>
+                  </svg>
+                </div>
+                <p class="demo-label">Demo coming soon</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="work-info">
+          <div class="work-tags">
+            <span class="tag">Android</span>
+            <span class="tag">Kotlin</span>
+            <span class="tag">Machine Learning</span>
+            <span class="tag">Computer Vision</span>
+          </div>
+          <h3 class="work-title">FSL Recognition App</h3>
+          <p class="work-subtitle">Filipino Sign Language · Undergraduate Thesis · 2022–2023</p>
+          <p class="work-desc">
+            Designed and developed an Android app capable of interpreting
+            <strong>105 Filipino Sign Language glosses</strong> using computer vision and ML.
+            Runs on-device via TFLite — no internet required.
+          </p>
+          <ul class="work-bullets">
+            <li>Full Android app in Kotlin with real-time camera input</li>
+            <li>ML model trained on the FSL105 dataset, deployed via TFLite</li>
+            <li>Vision pipeline classifying 105 distinct hand gestures</li>
+            <li>Published as undergraduate research</li>
+          </ul>
+          <a
+            href="https://www.semanticscholar.org/paper/Development-of-Vision-Based-Mobile-Application-for-BautistaBautista/594dc8938e38aef5fef9b640dca34468bf446d66"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >Read the Paper ↗</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== VIDEO ===================== -->
+  <section id="video" class="section">
+    <div class="container container--narrow">
+      <p class="section-eyebrow">A Quick Intro</p>
+      <div class="video-placeholder">
+        <div class="video-inner">
+          <div class="play-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <polygon points="5,3 19,12 5,21"/>
+            </svg>
+          </div>
+          <p class="video-coming">Coming Soon</p>
+          <p class="video-sub">A 60-second intro from Joshua</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CONTACT ===================== -->
+  <section id="contact" class="section">
+    <div class="container container--narrow contact-center">
+      <p class="section-eyebrow">Contact</p>
+      <h2 class="contact-heading">Let's talk.</h2>
+      <a href="mailto:joshuatorre.careers@gmail.com" class="contact-email">
+        joshuatorre.careers@gmail.com
+      </a>
+      <div class="contact-socials">
+        <a
+          href="https://www.linkedin.com/in/joshua-emmanuel-torre/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+        >LinkedIn ↗</a>
+        <a
+          href="https://github.com/joshuatorre1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="social-btn"
+        >GitHub ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Built with AI · Joshua Torre · 2025</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
